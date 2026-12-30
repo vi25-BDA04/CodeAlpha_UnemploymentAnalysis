@@ -1,0 +1,309 @@
+{
+  "data_cleaning": {
+    "raw_rows": 768,
+    "raw_cols": 7,
+    "blank_rows_removed": 28,
+    "clean_rows": 740,
+    "duplicates": 0,
+    "missing_values": 0,
+    "unique_regions": 28,
+    "date_start": "2019-05-31",
+    "date_end": "2020-06-30",
+    "unique_months": 14,
+    "rural_rows": 359,
+    "urban_rows": 381,
+    "incomplete_series": [
+      {
+        "region": "Assam",
+        "area": "Rural",
+        "months_present": 12
+      },
+      {
+        "region": "Chandigarh",
+        "area": "Urban",
+        "months_present": 12
+      },
+      {
+        "region": "Goa",
+        "area": "Rural",
+        "months_present": 12
+      },
+      {
+        "region": "Goa",
+        "area": "Urban",
+        "months_present": 12
+      },
+      {
+        "region": "Jammu & Kashmir",
+        "area": "Rural",
+        "months_present": 11
+      },
+      {
+        "region": "Jammu & Kashmir",
+        "area": "Urban",
+        "months_present": 10
+      },
+      {
+        "region": "Meghalaya",
+        "area": "Urban",
+        "months_present": 13
+      },
+      {
+        "region": "Puducherry",
+        "area": "Rural",
+        "months_present": 12
+      },
+      {
+        "region": "Sikkim",
+        "area": "Rural",
+        "months_present": 5
+      },
+      {
+        "region": "Sikkim",
+        "area": "Urban",
+        "months_present": 12
+      },
+      {
+        "region": "Uttarakhand",
+        "area": "Rural",
+        "months_present": 13
+      }
+    ]
+  },
+  "overall_stats": {
+    "mean_unemp": 11.79,
+    "median_unemp": 8.35,
+    "std_unemp": 10.72,
+    "min_unemp": 0.0,
+    "max_unemp": 76.74,
+    "rural_mean_unemp": 10.32,
+    "urban_mean_unemp": 13.17,
+    "zero_unemp_rows": 11,
+    "peak_observation": {
+      "region": "Puducherry",
+      "area": "Urban",
+      "date": "2020-04-30",
+      "rate": 76.74
+    }
+  },
+  "monthly_means": {
+    "2019-05": {
+      "overall": 8.87,
+      "rural": 7.07,
+      "urban": 10.55,
+      "lpr_mean": 43.9,
+      "employed_total_m": 400.15
+    },
+    "2019-06": {
+      "overall": 9.3,
+      "rural": 8.2,
+      "urban": 10.33,
+      "lpr_mean": 43.75,
+      "employed_total_m": 397.37
+    },
+    "2019-07": {
+      "overall": 9.03,
+      "rural": 7.74,
+      "urban": 10.23,
+      "lpr_mean": 43.71,
+      "employed_total_m": 399.84
+    },
+    "2019-08": {
+      "overall": 9.64,
+      "rural": 8.5,
+      "urban": 10.73,
+      "lpr_mean": 43.65,
+      "employed_total_m": 399.61
+    },
+    "2019-09": {
+      "overall": 9.05,
+      "rural": 7.04,
+      "urban": 10.92,
+      "lpr_mean": 44.3,
+      "employed_total_m": 402.45
+    },
+    "2019-10": {
+      "overall": 9.9,
+      "rural": 9.05,
+      "urban": 10.72,
+      "lpr_mean": 44.0,
+      "employed_total_m": 401.41
+    },
+    "2019-11": {
+      "overall": 9.87,
+      "rural": 8.43,
+      "urban": 11.25,
+      "lpr_mean": 44.11,
+      "employed_total_m": 400.05
+    },
+    "2019-12": {
+      "overall": 9.5,
+      "rural": 8.23,
+      "urban": 10.63,
+      "lpr_mean": 43.67,
+      "employed_total_m": 391.0
+    },
+    "2020-01": {
+      "overall": 9.95,
+      "rural": 7.84,
+      "urban": 11.98,
+      "lpr_mean": 44.05,
+      "employed_total_m": 406.9
+    },
+    "2020-02": {
+      "overall": 9.96,
+      "rural": 8.75,
+      "urban": 11.13,
+      "lpr_mean": 43.72,
+      "employed_total_m": 403.01
+    },
+    "2020-03": {
+      "overall": 10.7,
+      "rural": 9.68,
+      "urban": 11.57,
+      "lpr_mean": 43.08,
+      "employed_total_m": 390.86
+    },
+    "2020-04": {
+      "overall": 23.64,
+      "rural": 21.75,
+      "urban": 25.46,
+      "lpr_mean": 35.14,
+      "employed_total_m": 269.45
+    },
+    "2020-05": {
+      "overall": 24.88,
+      "rural": 21.21,
+      "urban": 28.4,
+      "lpr_mean": 38.5,
+      "employed_total_m": 299.85
+    },
+    "2020-06": {
+      "overall": 11.9,
+      "rural": 11.83,
+      "urban": 11.98,
+      "lpr_mean": 40.55,
+      "employed_total_m": 369.35
+    }
+  },
+  "period_summary": {
+    "Pre-COVID (May 2019-Feb 2020)": {
+      "records": 536,
+      "overall_mean": 9.51,
+      "rural_mean": 8.09,
+      "urban_mean": 10.84,
+      "lpr_mean": 43.89
+    },
+    "Transition (Mar 2020)": {
+      "records": 52,
+      "overall_mean": 10.7,
+      "rural_mean": 9.68,
+      "urban_mean": 11.57,
+      "lpr_mean": 43.08
+    },
+    "Lockdown Peak (Apr-May 2020)": {
+      "records": 102,
+      "overall_mean": 24.26,
+      "rural_mean": 21.48,
+      "urban_mean": 26.93,
+      "lpr_mean": 36.82
+    },
+    "Early Unlock (Jun 2020)": {
+      "records": 50,
+      "overall_mean": 11.9,
+      "rural_mean": 11.83,
+      "urban_mean": 11.98,
+      "lpr_mean": 40.55
+    }
+  },
+  "common_series_employment_millions": {
+    "n_common_series": 45,
+    "feb_2020": 390.11,
+    "mar_2020": 376.55,
+    "apr_2020": 268.52,
+    "may_2020": 285.84,
+    "jun_2020": 359.23,
+    "drop_feb_to_apr_m": -121.59,
+    "drop_feb_to_apr_pct": -31.17
+  },
+  "welch_ttest_lockdown_vs_precovid": {
+    "t_statistic": 8.41,
+    "p_value": 1.85e-13
+  },
+  "top_5_states_overall": {
+    "Tripura": 28.35,
+    "Haryana": 26.28,
+    "Jharkhand": 20.59,
+    "Bihar": 18.92,
+    "Himachal Pradesh": 18.54
+  },
+  "bottom_5_states_overall": {
+    "Gujarat": 6.66,
+    "Uttarakhand": 6.58,
+    "Assam": 6.43,
+    "Odisha": 5.66,
+    "Meghalaya": 4.8
+  },
+  "top_10_covid_spikes": [
+    {
+      "region": "Puducherry",
+      "pre_covid": 1.59,
+      "lockdown_peak": 75.42,
+      "spike_pp": 73.82
+    },
+    {
+      "region": "Jharkhand",
+      "pre_covid": 14.28,
+      "lockdown_peak": 57.12,
+      "spike_pp": 42.84
+    },
+    {
+      "region": "Tamil Nadu",
+      "pre_covid": 2.84,
+      "lockdown_peak": 40.85,
+      "spike_pp": 38.02
+    },
+    {
+      "region": "Bihar",
+      "pre_covid": 13.83,
+      "lockdown_peak": 47.25,
+      "spike_pp": 33.41
+    },
+    {
+      "region": "Karnataka",
+      "pre_covid": 3.23,
+      "lockdown_peak": 24.47,
+      "spike_pp": 21.24
+    },
+    {
+      "region": "Haryana",
+      "pre_covid": 22.94,
+      "lockdown_peak": 40.3,
+      "spike_pp": 17.36
+    },
+    {
+      "region": "Madhya Pradesh",
+      "pre_covid": 4.74,
+      "lockdown_peak": 21.85,
+      "spike_pp": 17.11
+    },
+    {
+      "region": "Andhra Pradesh",
+      "pre_covid": 5.04,
+      "lockdown_peak": 21.99,
+      "spike_pp": 16.95
+    },
+    {
+      "region": "Telangana",
+      "pre_covid": 4.66,
+      "lockdown_peak": 21.4,
+      "spike_pp": 16.74
+    },
+    {
+      "region": "Kerala",
+      "pre_covid": 6.99,
+      "lockdown_peak": 21.45,
+      "spike_pp": 14.46
+    }
+  ]
+}
